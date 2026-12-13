@@ -3449,7 +3449,7 @@ end
 
 -- XPerl_Unit_UpdateReadyState
 function XPerl_Unit_UpdateReadyState(self)
-	local status = conf.showReadyCheck and self.partyid and GetReadyCheckStatus(self.partyid)
+	local status = conf and conf.showReadyCheck and self.partyid and GetReadyCheckStatus(self.partyid)
 	if (status) then
 		self.statsFrame.ready:Show()
 		if (status == "ready") then
